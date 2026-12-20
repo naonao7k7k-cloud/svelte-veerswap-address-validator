@@ -1,0 +1,30 @@
+{
+  "name": "svelte-veerswap-address-validator",
+  "version": "1.0.0",
+  "description": "Svelte 5 action and form helper for offline multi-chain cryptocurrency address and destination-tag/memo validation.",
+  "type": "module",
+  "main": "index.js",
+  "types": "index.d.ts",
+  "license": "MIT",
+  "homepage": "https://veerswap.com/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/naonao7k7k-cloud/svelte-veerswap-address-validator.git"
+  },
+  "keywords": [
+    "svelte",
+    "svelte5",
+    "forms",
+    "validation",
+    "crypto",
+    "web3",
+    "address",
+    "memo"
+  ],
+  "peerDependencies": {
+    "svelte": "^4.0.0 || ^5.0.0"
+  },
+  "dependencies": {
+    "veerswap-address-validator": "^1.1.0"
+  }
+}
